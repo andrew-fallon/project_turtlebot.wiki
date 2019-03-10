@@ -19,7 +19,11 @@
 
 
 **Return to Object**
-* Item request code (autonomously return)
+* Goal: Autonomously return to item(s) requested
+* Return to location where object was detected
+* Spin if necessary
+* Travel to locations in order requested
+* Return to home
 
 **Spin**
 * Goal: Function to rotate robot X degrees
