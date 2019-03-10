@@ -20,6 +20,7 @@
 
 **Return to Object**
 * Goal: Autonomously return to item(s) requested
+* Assumptions: have detected all items requested
 * Return to location where object was detected
 * Spin if necessary
 * Travel to locations in order requested
