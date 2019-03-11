@@ -16,6 +16,11 @@
 * When/how to spin to increase chance of object detection
 * Idea 1: Choose furthest known point in straight line, go to point, repeat, if furthest point below threshold, turn 90 degrees and repeat
 * Idea 2: Continually pick furthest known point
+* WORKING NOW:
+  * Pick the furthest 0 in the occupancy field and set that as cmd_nav goal
+  * Need to publish this continuously as that is how the Navigator.py run_navigator() function works
+  * Need to find out why some zeros are outside of current map? Wrong logic? Maybe pick a zero with other zeros bordering it...
+
 
 
 **Return to Object**
