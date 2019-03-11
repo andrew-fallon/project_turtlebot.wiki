@@ -35,7 +35,7 @@
 * Travel to locations in order requested
 * Return to home
 
-**Spin **
+**Spin**
 * Goal: Function to rotate robot X degrees
 
 **Other Considerations**
