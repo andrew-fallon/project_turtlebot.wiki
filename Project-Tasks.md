@@ -1,4 +1,4 @@
-**Initial State**
+**Initial State (Tane)**
 * Goal: Build map at origin to account for LIDAR blindspot
 * Dependencies: spin, pose_ctrl/A* 
 * Assumptions: obstacle free placement
@@ -8,7 +8,7 @@
 * Spin 180 degrees CW
 * Drive 0.6 meters (back to origin)
 
-**Frontier Exploration**
+**Frontier Exploration (Andrew/Shawn)**
 * Goal: Explore environment collision-free until termination condition is met
 * Dependencies: Occupancy grid, spin, astar, pose_ctrl
 * Assumptions: known total map area
@@ -21,9 +21,13 @@
   * Need to publish this continuously as that is how the Navigator.py run_navigator() function works
   * Need to find out why some zeros are outside of current map? Wrong logic? Maybe pick a zero with other zeros bordering it...
 
+**Command Center Visualization (Allen)**
+* Have supervisor modes be visible on the robot
+* Add a turtlebot heading to the cylinder
+* Frontier exploration points
+* Keep a path of where we have been? Can keep only last minute of travel
 
-
-**Return to Object**
+**Return to Object (Riley/Jerin)**
 * Goal: Autonomously return to item(s) requested
 * Assumptions: have detected all items requested
 * Return to location where object was detected
@@ -31,10 +35,11 @@
 * Travel to locations in order requested
 * Return to home
 
-**Spin**
+**Spin **
 * Goal: Function to rotate robot X degrees
 
 **Other Considerations**
 * Reorder supervisor states/logic
 * Adjust ASTAR algorithm to eliminate diagonal movements
-* Clean up object detection and visualization script (incorporate robot state in RViz)
+* Different frontier search methods
+* Buffer expand obstacles in occupancy grid (at least for motion planning)
